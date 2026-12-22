@@ -1,0 +1,601 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@attendix.ac.id",
+      "passwordHash": "$2a$10$y.w/sogJnzJz3TgwADWj/.kGfQD6L2f2a4fQqENzrdW3r7AjL.u5y",
+      "nama": "Administrator Akademik",
+      "role": "admin",
+      "nimNidn": "ADM-001",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 10,
+      "username": "240160221026",
+      "email": "240160221026@studend.unsap.ac.id",
+      "passwordHash": "$2a$10$KrBjZOv4QkOTrZ/Zesurx.No/owH/xi3yjyy1KccvkNPx0GrFkMrS",
+      "nama": "Muhammad Mulky Koiruddin Farrij",
+      "role": "mahasiswa",
+      "nimNidn": "240160221026",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 11,
+      "username": "240160221006",
+      "email": "240160221006@student.unsap.ac.id",
+      "passwordHash": "$2a$10$CeGKLNQYT3fz5NVCPN3cE.nhk58oXuEQOhoul30Dr00aW3zksN1QW",
+      "nama": "Dadika Yudiana",
+      "role": "mahasiswa",
+      "nimNidn": "240160221006",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 12,
+      "username": "240160221055",
+      "email": "240160221055@student.unsap.ac.id",
+      "passwordHash": "$2a$10$VnK5sypC2jVSjtECel0w/.c3cTNQz5bVl4SG8QtT865LNaCNBCmii",
+      "nama": "Sarah Azkiya",
+      "role": "mahasiswa",
+      "nimNidn": "240160221055",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 13,
+      "username": "240160221048",
+      "email": "240160221048@student.unsap.ac.id",
+      "passwordHash": "$2a$10$UBh2XOun0mG01eb17wAAU.9XwBIaer4IUD2DYBuQShh7a1bkiUXS6",
+      "nama": "Yosep Adipura Hendryana",
+      "role": "mahasiswa",
+      "nimNidn": "240160221048",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 14,
+      "username": "240160221001",
+      "email": "240160221001@student.unsap.ac.id",
+      "passwordHash": "$2a$10$LQYCRwxUbb9mN/OFW7VmHOp7r8bS/nLUtic9FNiGV8aTio50rahdC",
+      "nama": "Aldi Restu Fauzi Supriyadi",
+      "role": "mahasiswa",
+      "nimNidn": "240160221001",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 17,
+      "username": "dosen001",
+      "email": "agunguntara@unsap.ac.id",
+      "passwordHash": "$2a$10$FtR.RYdmvax8WErlVVauLuAbhaRNJu0XHfUkmZBvlTm3QCeu59Deu",
+      "nama": "Agun Guntara, M.Kom",
+      "role": "dosen",
+      "nimNidn": "001",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 18,
+      "username": "dosen002",
+      "email": "atepruhiat@unsap.ac.id",
+      "passwordHash": "$2a$10$kcCrbdfSvQQLmgkzWFr3zuOSn.u40lRM8fyeIHMbEuclGAI46x1WC",
+      "nama": "Atep Ruhiat, M.Kom",
+      "role": "dosen",
+      "nimNidn": "002",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 19,
+      "username": "dosen003",
+      "email": "yanyansofiyan@unsap.ac.id",
+      "passwordHash": "$2a$10$kTVj1QoseI7LJ4D0FB65iu59WLWXorPPqo.rBLPXWjUZcchjDBQ1a",
+      "nama": "Yanyan Sofiyan",
+      "role": "dosen",
+      "nimNidn": "003",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 20,
+      "username": "004",
+      "email": "sribekti@unsap.ac.id",
+      "passwordHash": "$2a$10$EWDOu8ZQGbFXxpJvmhOHfumMozijfjtQQzXeobbybj7CCmRI5XMiK",
+      "nama": "Sri Bekti Handayani, S.T, M.Kom",
+      "role": "dosen",
+      "nimNidn": "004",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 21,
+      "username": "dosen005",
+      "email": "dwiyuniarto@unsap.ac.id",
+      "passwordHash": "$2a$10$0Yx3cSdy0WNGke7Yt3Tu6Ox09fEzTrcSHpi7ZpPEGXDwN3TF7tjuS",
+      "nama": "H. Dwi Yuniarto, S.Sos., M.Kom., Ph.D.",
+      "role": "dosen",
+      "nimNidn": "005",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 22,
+      "username": "dosen006",
+      "email": "iyatratna@unsap.ac.id",
+      "passwordHash": "$2a$10$6Rf3gO8FZKmqRqP/Sp9gCu5ISewSUaeDoL10pzEDHBHi6v/Q3zV02",
+      "nama": "Iyat Ratna Komala, M.Kom.",
+      "role": "dosen",
+      "nimNidn": "006",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 23,
+      "username": "dosen007",
+      "email": "eggyjulian@unsap.ac.id",
+      "passwordHash": "$2a$10$mZx2SkD5Wc1qZE9SXE3LzeyQkEIi/xQ4lluG6odnBWyo6x1BIEsia",
+      "nama": "Eggy Julian",
+      "role": "dosen",
+      "nimNidn": "007",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 26,
+      "username": "240160221047",
+      "email": "windanur@student.unsap.ac.id",
+      "passwordHash": "$2a$10$zGwI46WL9o0b5TTQvCFx5OKptmGwTWKTKIwMRN8QrbkN1Wl/kXny2",
+      "nama": "Winda Nur",
+      "role": "mahasiswa",
+      "nimNidn": "240160221047",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 27,
+      "username": "240160221011",
+      "email": "faatinashri@student.unsap.ac.id",
+      "passwordHash": "$2a$10$7VQgVMelRl1.upNVlquYQ.e5R.B/mlmNjUeRnXtZRXQZEJfB7eO1S",
+      "nama": "Faatin Ashri",
+      "role": "mahasiswa",
+      "nimNidn": "240160221011",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 28,
+      "username": "dosen008",
+      "email": "kikialibasah@unsap.ac.id",
+      "passwordHash": "$2a$10$mqhg4JpWOgilMVZqhns4/urhOGxDvOynPXB45FjRC9U.zXLoSgYza",
+      "nama": "Kiki Alibasah, M.Kom.",
+      "role": "dosen",
+      "nimNidn": "008",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    },
+    {
+      "id": 29,
+      "username": "dosen009",
+      "email": "Lenihayati@unsap.ac.id",
+      "passwordHash": "$2a$10$kS7sLZqCWpwLlontmLCjKuvTcI/6J1ImYeM1penKrHuHmEmZIq30y",
+      "nama": "Leni Hayati, S.Si., M.A.B.",
+      "role": "dosen",
+      "nimNidn": "009",
+      "kelas": "-",
+      "prodi": "Sistem Informasi",
+      "status": "Aktif"
+    }
+  ],
+  "mataKuliah": [
+    {
+      "id": 1,
+      "kode": "SI001",
+      "nama": "Perencanaan Strategi Sistem Informasi",
+      "sks": 3,
+      "prodi": "Sistem Informasi",
+      "deskripsi": "",
+      "kelas": "SI-5A",
+      "semester": "Ganjil 2026/2027",
+      "semesterKe": 5,
+      "hari": "Senin",
+      "jamMulai": "10.30",
+      "jamSelesai": "12.59",
+      "ruangan": "Ruang 6A",
+      "ruanganId": 4,
+      "tahunAkademik": "2026/2027",
+      "dosenId": 18,
+      "status": "Aktif"
+    },
+    {
+      "id": 2,
+      "kode": "SI002",
+      "nama": "Pemrogaman Berbasis Web Back End",
+      "sks": 3,
+      "prodi": "Sistem Informasi",
+      "deskripsi": "",
+      "kelas": "SI-5A",
+      "semester": "Ganjil 2026/2027",
+      "semesterKe": 5,
+      "hari": "Senin",
+      "jamMulai": "14.00",
+      "jamSelesai": "16.29",
+      "ruangan": "Lab Komputer 1",
+      "ruanganId": 6,
+      "tahunAkademik": "2026/2027",
+      "dosenId": 19,
+      "status": "Aktif"
+    },
+    {
+      "id": 3,
+      "kode": "SI003",
+      "nama": "Manajemen Proyek Sistem Informasi",
+      "sks": 3,
+      "prodi": "Sistem Informasi",
+      "deskripsi": "",
+      "kelas": "SI-5A",
+      "semester": "Ganjil 2026/2027",
+      "semesterKe": 5,
+      "hari": "Rabu",
+      "jamMulai": "08.00",
+      "jamSelesai": "10.29",
+      "ruangan": "Ruang 6A",
+      "ruanganId": 4,
+      "tahunAkademik": "2026/2027",
+      "dosenId": 20,
+      "status": "Aktif"
+    },
+    {
+      "id": 4,
+      "kode": "SI004",
+      "nama": "Sistem Informasi Enterprise",
+      "sks": 3,
+      "prodi": "Sistem Informasi",
+      "deskripsi": "",
+      "kelas": "SI-5A",
+      "semester": "Ganjil 2026/2027",
+      "semesterKe": 5,
+      "hari": "Rabu",
+      "jamMulai": "10.30",
+      "jamSelesai": "12.59",
+      "ruangan": "Ruang 6A",
+      "ruanganId": 4,
+      "tahunAkademik": "2026/2027",
+      "dosenId": 17,
+      "status": "Aktif"
+    },
+    {
+      "id": 5,
+      "kode": "SI005",
+      "nama": "Tata Kelola Teknologi Informasi",
+      "sks": 2,
+      "prodi": "Sistem Informasi",
+      "deskripsi": "",
+      "kelas": "SI-5A",
+      "semester": "Ganjil 2026/2027",
+      "semesterKe": 5,
+      "hari": "Rabu",
+      "jamMulai": "14.40",
+      "jamSelesai": "16.19",
+      "ruangan": "Ruang 6A",
+      "ruanganId": 4,
+      "tahunAkademik": "2026/2027",
+      "dosenId": 21,
+      "status": "Aktif"
+    },
+    {
+      "id": 6,
+      "kode": "SI006",
+      "nama": "Analisis & Perancangan Berorientasi Objek",
+      "sks": 3,
+      "prodi": "Sistem Informasi",
+      "deskripsi": "",
+      "kelas": "SI-5A",
+      "semester": "Ganjil 2026/2027",
+      "semesterKe": 5,
+      "hari": "Kamis",
+      "jamMulai": "08.00",
+      "jamSelesai": "10.29",
+      "ruangan": "Ruang 6A",
+      "ruanganId": 4,
+      "tahunAkademik": "2026/2027",
+      "dosenId": 22,
+      "status": "Aktif"
+    },
+    {
+      "id": 7,
+      "kode": "SI007",
+      "nama": "Digital Startup",
+      "sks": 2,
+      "prodi": "Sistem Informasi",
+      "deskripsi": "",
+      "kelas": "SI-5A",
+      "semester": "Ganjil 2026/2027",
+      "semesterKe": 5,
+      "hari": "Kamis",
+      "jamMulai": "10.30",
+      "jamSelesai": "12.09",
+      "ruangan": "Ruang 6A",
+      "ruanganId": 4,
+      "tahunAkademik": "2026/2027",
+      "dosenId": 23,
+      "status": "Aktif"
+    }
+  ],
+  "pesertaKelas": [
+    {
+      "id": 1,
+      "mataKuliahId": 1,
+      "mahasiswaId": 10,
+      "status": "Aktif"
+    },
+    {
+      "id": 2,
+      "mataKuliahId": 2,
+      "mahasiswaId": 10,
+      "status": "Aktif"
+    },
+    {
+      "id": 3,
+      "mataKuliahId": 3,
+      "mahasiswaId": 10,
+      "status": "Aktif"
+    },
+    {
+      "id": 4,
+      "mataKuliahId": 4,
+      "mahasiswaId": 10,
+      "status": "Aktif"
+    },
+    {
+      "id": 5,
+      "mataKuliahId": 5,
+      "mahasiswaId": 10,
+      "status": "Aktif"
+    },
+    {
+      "id": 6,
+      "mataKuliahId": 6,
+      "mahasiswaId": 10,
+      "status": "Aktif"
+    },
+    {
+      "id": 7,
+      "mataKuliahId": 7,
+      "mahasiswaId": 10,
+      "status": "Aktif"
+    }
+  ],
+  "sesiAbsensi": [
+    {
+      "id": 1,
+      "mataKuliahId": 4,
+      "dosenId": 17,
+      "tanggal": "2026-12-21",
+      "waktuBuka": "14.06",
+      "waktuTutup": "14.06",
+      "batasWaktu": "2026-12-21T07:11:08.187Z",
+      "durasiMenit": 5,
+      "status": "selesai",
+      "qrToken": "881A3834"
+    },
+    {
+      "id": 2,
+      "mataKuliahId": 4,
+      "dosenId": 17,
+      "tanggal": "2026-12-22",
+      "waktuBuka": "14.03",
+      "waktuTutup": "14.04",
+      "batasWaktu": "2026-12-22T07:04:31.007Z",
+      "durasiMenit": 1,
+      "status": "selesai",
+      "qrToken": "2267E27C"
+    },
+    {
+      "id": 3,
+      "mataKuliahId": 4,
+      "dosenId": 17,
+      "tanggal": "2026-12-22",
+      "waktuBuka": "14.04",
+      "waktuTutup": "14.25",
+      "batasWaktu": "2026-12-22T07:09:42.068Z",
+      "durasiMenit": 5,
+      "status": "selesai",
+      "qrToken": "8B7FF349"
+    }
+  ],
+  "absensi": [
+    {
+      "id": 1,
+      "sesiId": 1,
+      "mahasiswaId": 10,
+      "tanggal": "2026-12-21",
+      "waktuScan": null,
+      "status": "Hadir",
+      "keterangan": "Manual"
+    },
+    {
+      "id": 2,
+      "sesiId": 2,
+      "mahasiswaId": 10,
+      "tanggal": "2026-12-22",
+      "waktuScan": null,
+      "status": "Hadir",
+      "keterangan": "Manual"
+    },
+    {
+      "id": 3,
+      "sesiId": 3,
+      "mahasiswaId": 10,
+      "tanggal": "2026-12-22",
+      "waktuScan": "14.05",
+      "status": "Hadir",
+      "keterangan": "Terverifikasi"
+    }
+  ],
+  "absensiDosen": [
+    {
+      "id": 20,
+      "sesiId": null,
+      "mataKuliahId": 9,
+      "dosenId": 2,
+      "tanggal": "2026-12-20",
+      "waktuBuka": "13.56",
+      "waktuAbsen": "13.56",
+      "status": "Hadir",
+      "keterangan": "Mengajar",
+      "lokasi": {
+        "lat": -6.2001234,
+        "lng": 106.8009876,
+        "accuracy": 12.35
+      }
+    },
+    {
+      "id": 21,
+      "sesiId": null,
+      "mataKuliahId": 9,
+      "dosenId": 2,
+      "tanggal": "2026-12-20",
+      "waktuBuka": "13.56",
+      "waktuAbsen": "13.56",
+      "status": "Tidak Mengajar",
+      "keterangan": "Tidak Mengajar",
+      "lokasi": {
+        "lat": -6.2001234,
+        "lng": 106.8009876,
+        "accuracy": 12.35
+      }
+    },
+    {
+      "id": 22,
+      "sesiId": null,
+      "mataKuliahId": 10,
+      "dosenId": 2,
+      "tanggal": "2026-12-20",
+      "waktuBuka": "13.56",
+      "waktuAbsen": "13.56",
+      "status": "Hadir",
+      "keterangan": "Mengajar",
+      "lokasi": {
+        "lat": -6.2001234,
+        "lng": 106.8009876,
+        "accuracy": 12.35
+      }
+    },
+    {
+      "id": 23,
+      "sesiId": null,
+      "mataKuliahId": 10,
+      "dosenId": 2,
+      "tanggal": "2026-12-20",
+      "waktuBuka": "13.56",
+      "waktuAbsen": "13.56",
+      "status": "Tidak Mengajar",
+      "keterangan": "Tidak Mengajar",
+      "lokasi": {
+        "lat": -6.2001234,
+        "lng": 106.8009876,
+        "accuracy": 12.35
+      }
+    },
+    {
+      "id": 24,
+      "sesiId": null,
+      "mataKuliahId": 4,
+      "dosenId": 17,
+      "tanggal": "2026-12-22",
+      "waktuBuka": "14.03",
+      "waktuAbsen": "14.03",
+      "status": "Hadir",
+      "keterangan": "Mengajar",
+      "lokasi": {
+        "lat": -6.8361617,
+        "lng": 107.9237751,
+        "accuracy": 102
+      }
+    }
+  ],
+  "ruangan": [
+    {
+      "id": 1,
+      "kode": "R5A",
+      "nama": "Ruang 5A",
+      "gedung": "FTI",
+      "kapasitas": 40,
+      "lokasi": "Gedung FTI Lantai 5",
+      "status": "Aktif"
+    },
+    {
+      "id": 2,
+      "kode": "LAB2",
+      "nama": "Lab Komputer 2",
+      "gedung": "FTI",
+      "kapasitas": 35,
+      "lokasi": "Gedung FTI Lantai 2",
+      "status": "Aktif"
+    },
+    {
+      "id": 3,
+      "kode": "R4A",
+      "nama": "Ruang 4A",
+      "gedung": "FTI",
+      "kapasitas": 40,
+      "lokasi": "Gedung FTI Lantai 4",
+      "status": "Aktif"
+    },
+    {
+      "id": 4,
+      "kode": "R6A",
+      "nama": "Ruang 6A",
+      "gedung": "FTI",
+      "kapasitas": 40,
+      "lokasi": "Gedung FTI Lantai 6",
+      "status": "Aktif"
+    },
+    {
+      "id": 5,
+      "kode": "R6B",
+      "nama": "Ruang 6B",
+      "gedung": "FTI",
+      "kapasitas": 40,
+      "lokasi": "Gedung FTI Lantai 6",
+      "status": "Aktif"
+    },
+    {
+      "id": 6,
+      "kode": "LAB1",
+      "nama": "Lab Komputer 1",
+      "gedung": "FTI",
+      "kapasitas": 35,
+      "lokasi": "Gedung FTI Lantai 2",
+      "status": "Aktif"
+    },
+    {
+      "id": 7,
+      "kode": "R5B",
+      "nama": "Ruang 5B",
+      "gedung": "FTI",
+      "kapasitas": 40,
+      "lokasi": "Gedung FTI Lantai 5",
+      "status": "Aktif"
+    }
+  ]
+}
